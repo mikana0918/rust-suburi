@@ -1,0 +1,26 @@
+# Rust
+target/
+Cargo.lock
+
+# Benchmark results
+criterion/
+bench_test_data/
+test_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Comparison binaries
+go_grep
+node_modules/
+
+# Test files
+*.tmp

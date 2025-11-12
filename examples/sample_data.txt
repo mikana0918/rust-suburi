@@ -1,0 +1,21 @@
+This is a sample text file for testing BlazeGrep.
+It contains multiple lines with different patterns.
+
+TODO: Add more features to the search tool
+FIXME: Handle binary files better
+
+Email addresses:
+- user@example.com
+- admin@test.org
+- contact@blazegrep.rs
+
+URLs:
+- https://www.rust-lang.org
+- http://github.com/rust-lang/rust
+
+Some numbers:
+12345
+67890
+Phone: 123-456-7890
+
+END OF FILE
